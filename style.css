@@ -1,0 +1,86 @@
+/* Add styles here */
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #000000;
+}
+
+.container {
+    background: #21295C;
+    width: 300px;
+    padding: 22px;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 0 0 10px #ffffff;
+    width: 500px;
+    padding-top: 100px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #fff;
+    padding-bottom: 40px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 40px;
+}
+
+form input {
+    width: 95%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #999;
+    border-radius: 4px;
+    
+    
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #0077ff;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #005ccc;
+    width: 100px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #fcfcfc;
+    padding: 8px;
+    box-shadow: 10px;
+    border-radius: 16px;
+}
+
+p {
+    color: white;
+}
+
+a{
+    color: rgba(232, 24, 24, 0.967);
+}
+
+
+.container2 {
+    color: white;
+    
+}
